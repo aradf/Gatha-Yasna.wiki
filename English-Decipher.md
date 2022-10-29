@@ -1,1 +1,1 @@
-Abraham Anquetil-Duperron was born in Paris in 1731 and credited with translation of Gatha to a Europan Language [](https://en.wikipedia.org/wiki/Abraham_Hyacinthe_Anquetil-Duperron)
+Abraham Anquetil-Duperron was born in Paris in 1731 and credited with translation of Gatha to a Europan Language.  [Anquetil-Duperron](https://en.wikipedia.org/wiki/Abraham_Hyacinthe_Anquetil-Duperron) discovered the similarities between Avestan and Sanskrit lanuages.
