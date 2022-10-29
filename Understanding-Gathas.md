@@ -16,4 +16,6 @@
 
 [1 گاتها و رستاخیز فرهنگی ایران](https://www.youtube.com/watch?v=zJgAiTF4mHw)
 
+[2 گاتها و رستاخیز فرهنگی ایران](https://www.youtube.com/watch?v=BjKjKhbD-VI&t=3s)
+
 [گاتها و رستاخیز فرهنگی ایران 3](https://www.youtube.com/watch?v=tbGo2YjEPEs)
