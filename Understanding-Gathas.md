@@ -14,5 +14,6 @@
 
 [Mobed Kamran Jamshidi موبد کامران جمشیدی ](https://www.youtube.com/watch?v=f7tchHEo8Es)
 
-[گاتها و رستاخیز فرهنگی ایران](https://www.youtube.com/watch?v=zJgAiTF4mHw)
+[1 گاتها و رستاخیز فرهنگی ایران](https://www.youtube.com/watch?v=zJgAiTF4mHw)
 
+[گاتها و رستاخیز فرهنگی ایران 3](https://www.youtube.com/watch?v=tbGo2YjEPEs)
