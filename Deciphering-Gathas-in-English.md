@@ -5,5 +5,5 @@ The purpose of life is to have peace, serenity and joyful existence on mother ea
 
 Gathas song one:
 
-With uplifted arms O Ahura-maz-da, I pray and humbly with peace and serenity.  May all my actions be attuned with wisdom and cleansed thoughts and in harmony with the law of righteousness.  So I can please you and bring happiness to the soul of mother earth. 
+With uplifted arms O Ahura-maz-da, I pray and humbly ask for peace and serenity.  May all my actions be attuned with wisdom and cleansed thoughts and in harmony with the law of righteousness.  So I can please you and bring happiness to the soul of mother earth. 
 
