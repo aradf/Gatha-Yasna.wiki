@@ -8,3 +8,4 @@ Gathas song one:
 With uplifted arms O Ahura-maz-da, I pray (supplicate) and humbly ask for peace and serenity.  May all my actions be attuned with wisdom and cleansed thoughts and in harmony with the law of righteousness.  So I can please you and bring happiness to the soul of mother earth. 
 
 Thus O Mazda Ahura I come to you with cleansed thoughts, such that I may learn through righteousness, the joy of the both worlds.  The physical and that of the mind.  So, I may teach my companions and lead them to happiness.  
+
