@@ -13,5 +13,6 @@ Zoroaster recognizes that he is not aware of the tools and the mechanism to cont
 
 Gathas song two:
 
+The Soul of mother earth cries and complains to you.  Why did you create me? Who fashioned me this way. Anger, cruelty, hatred oppresses me. No one but you has the power to shield me.  Lead me to real happiness.    
 
 
