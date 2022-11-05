@@ -9,3 +9,9 @@ With uplifted arms O Ahura-maz-da, I pray (supplicate) and humbly ask for peace 
 
 Thus O Mazda Ahura I come to you with cleansed thoughts, such that I may learn through righteousness, the joy of both worlds.  The physical and that of the mind.  So, I may teach (through cognition) my companions and lead them to happiness (good fortuity/fortune).  
 
+Zoroaster recognizes that he is not aware of the tools and the mechanism to contrive a society based on good fortuity to result in prosperity, serenity and progress.  Meanwhile, he hears mother earth's passionate expression of grief (lament). 
+
+Gathas song two:
+
+
+
