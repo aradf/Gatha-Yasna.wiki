@@ -15,4 +15,6 @@ Gathas song two:
 
 The Soul (essence) of mother earth cries and complains to you.  Why did you create me? Who fashioned (shaped) me this way. Anger, cruelty, aggression oppresses (dominates) me. No one but you has the power to shield me.  Lead me to righteous happiness.    
 
+-------
+
 
