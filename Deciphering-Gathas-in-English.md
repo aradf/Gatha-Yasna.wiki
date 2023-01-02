@@ -21,6 +21,5 @@ Zarathustra must discover this secret.  He travels to tall mountains utilizing i
 
 Zarathustra talks about the construct or the mechanics of the dichotomy of these two forces in Gathas.  Before the day of selection, listen to the best conversation with open ears and observe with an open mind.  Every single one of you man or women select one of the two path based on understanding.  These two construct which came to existence in the mind concurrently.  Once walks on the cleansed path one walks the uncleaned path.  The wise person selects the cleansed path and the unwise the bad path.  When the two path meet, they created spiritual life and spiritual death.  Until the end of times the worst life belongs to the followers of deception and the best life to the followers of the truth.  From these two thoughts and minds the students of deception perform the worst actions and the students of the cleansed minds select the best actions to fulfill the path of the God of Life and wisdom.  They protect this path with an anchored devotion.  Oh the creator of the expanding knowledge show me the superior path such that I select it under the shadow of cleansed minds.  I achieve the highest level of intelligence (understanding) of life's phenomenon following the path of deep and expanding insight.
 
-
-
+The principal of life is based on freedom of selection between good and bad.  We live a life to make us fruitful and happy and make others around us happy. Joy and happiness belongs to those who seek joy and happiness for others.  
 
