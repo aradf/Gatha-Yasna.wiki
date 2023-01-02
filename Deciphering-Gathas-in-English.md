@@ -27,3 +27,7 @@ Oh, the God of expanding knowledge, you gave us the conscience (the inner voice 
 
 The religious leaders or faith-based enterprises did not accept Zarathustra's message and tried to stop him.  The deceivers with demonic personality and their followers who worship them inside ignorance all have uncleaned personality.  Their uncleaned deceitful ways have been mentioned as dark in seven countries.  Since they have troubled people's minds such that they have turned away from cleansed thoughts and justice.  They have trained others in the ways of self-deceptions such they they are deprived of good and cleansed life. The deceivers have become famous however you the god of life and wisdom know that the cleansed mind is the only way to righteousness and under its shadow good and justice will prevail.  Since victory for goodness and grace can not be obtained by force and torching people with hot iron. Oh Ahura Mazda you know the best that the final result of deceivers is to push people from cleansed deeds and ends their lives in troubled ways.  The leaders of faith based enterprises along with politicians chose chaos and the force of deception to stop the spread cleansed ways.
 
+Zarathustra ask about one hundred questions from Ahura Mazda in the Gathas.  He want to learn the construct of the universe such that he can help people with the philosophy of the better life. 
+
+
+
