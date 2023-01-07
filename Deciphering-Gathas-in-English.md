@@ -35,6 +35,6 @@ Zarathustra's philosophy and understanding of universe was not helpful for the f
 
 -------
 
-Teaching of Zarathustra is based on two pillars.  The first pillar is to contrive a joyful and peaceful life on mother earth.  The second pillar is the creation of mankind is to cooperate with Ahura Mazda and to make the world fruitful for the plant life, animal life and mankind continously.  
+Teaching of Zarathustra is based on two pillars.  The first pillar is to contrive a joyful and peaceful life on mother earth.  The second pillar is the creation of mankind is to cooperate with Ahura Mazda and to make the world fruitful (blossom) for the plant life, animal life and mankind continuously.  
 
 
