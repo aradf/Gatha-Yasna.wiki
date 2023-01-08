@@ -39,6 +39,8 @@ Teaching of Zarathustra is based on two pillars.  The first pillar is to contriv
 
 We would like to understand Ahura Mazda today.  Zarathustra recites Ahura Mazda more than 300 times in the Gatha.   We would like to understand where did this new hypotheses (point of view of God) named Ahura Mazda came from.  Ahura Mazda is the highest point in a system of Monotheism. It replaces the polytheism hypotheses of god which still exists today.  Did Zarathustra know that talking and referring to God as Ahura Mazda who is internal, the source of cleansed thoughts, the source of insight and the source of knowledge would shift the man and women's hypotheses (point of view) for the next few thousand years?  Zarathustra discovers and identifies Ahura Mazda in the his deep thoughts and internal world.  
 
+Zarathustra says in Gatha i found you in my deep thoughts and understood you are the beginning of all that exists and you are the source the cleansed minds.  When recognized you through the lens of wisdom I understood that you are the source of all rightness and judge of all man kinds behavior. 
+
 
 
 
