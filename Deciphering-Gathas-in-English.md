@@ -45,6 +45,9 @@ Zarathustra said to Ahura Mazda "I understand (recognition) you based on my thou
 
 Cognition is the key to push away superstition, belief, and blind devotion.  If fear is the back bone of belief, it becomes faith.  If one asks you about the time and you replay five p.m.  That person could ask you about the source of five p.m. since you do not have a watch.  You could respond by punishing that person for doubting you.  Their fear becomes faith.  Faith travels from one generation to another and replaces cognition.  Consequently, faith, or believe, or blind devotion has no place in the teaching of Zarathustra.  He has discovered two worlds of internal dialog or internal joy which is joined to the thought domain, since you only arrive at the internal joy from your mind. The second world is the physical world.
 
+The two domain of cognition or thoughts vs physical or material world co-exist and are connected during the life on Mother earth.  Oh Ahura Mazda I come to you the shadow of cleansed mind, so you teach me the joy and happiness of the two domains and worlds, such that I can train and help my followers.  The world physical is Astvand in the Gatha and the world cognition or thoughts is Manahieya.  When the connection is between the two worlds is weak, we get sick.  When the connection of these two worlds is ended, we leave hour physical body on mother earth and our thoughts and cognition continues in its domain.
+
+
 
 
 
