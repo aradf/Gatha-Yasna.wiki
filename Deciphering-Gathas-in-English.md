@@ -47,6 +47,7 @@ Cognition is the key to push away superstition, belief, and blind devotion.  If 
 
 The two domain of cognition or thoughts vs physical or material world co-exist and are connected during the life on Mother earth.  Oh Ahura Mazda I come to you the shadow of cleansed mind, so you teach me the joy and happiness of the two domains and worlds, such that I can train and help my followers.  The world physical is Astvand in the Gatha and the world cognition or thoughts is Manahieya.  When the connection is between the two worlds is weak, we get sick.  When the connection of these two worlds is ended, we leave hour physical body on mother earth and our thoughts and cognition continues in its domain.
 
+The most important part of cognition in the book of Gatha is 'da-e-yna'.  The best word for it in modern day Persian or English is consciousness.  'da-e-yna' is the root for the world 'da-na-y' or insight and knowledge in English.  It is like a computer that keeps track of hour thoughts, emotions, behaviors and conversations.  It continues to exist in the thought domain once our physical body dies.  Our loved ones in this world have their 'da-e-yna' to continue in the thoughts world.
 
 
 
