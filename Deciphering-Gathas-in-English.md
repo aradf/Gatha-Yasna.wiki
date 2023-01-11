@@ -49,6 +49,6 @@ The two domain of cognition or thoughts vs physical or material world co-exist a
 
 The most important part of cognition in the book of Gatha is 'da-e-yna'.  The best word for it in modern day Persian or English is consciousness.  'da-e-yna' is the root for the world 'da-na-y' or insight and knowledge in English.  It is like a computer that keeps track of hour thoughts, emotions, behaviors and conversations.  It continues to exist in the thought domain once our physical body dies.  Our loved ones in this world have their 'da-e-yna' to continue in the thoughts world.
 
-The world Ahura Mazda has three parts.  Aho is existence, ra is one who has or owner, mazda is expanding wisdom.  Fardosi translated Ahurz Mazda the God who gives life and wisdom.  In the Zarathustra's view of the world the god of life and wisdom is the source of joy and happiness in the two worlds.  
+The world Ahura Mazda has three parts.  Aho is existence, ra is one who has or owner, mazda is expanding wisdom.  Fardosi translated Ahurz Mazda the God who gives life and wisdom.  In the Zarathustra's view of the world the god of life and wisdom is the source of joy and happiness in the two worlds.  Zarathustra  understand wisdom to be more important than all knowledge and science. He says science that is not led by wisdom is destructive and science that is led by wisdom makes the world a better place. 
 
 
