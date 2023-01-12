@@ -55,4 +55,10 @@ The word Wisdom in Gatha is Kheratoy and is not related to knowledge and science
 
 Zarathustra said that the god of life and wisdom is the source of wisdom or the tool to tell good apart from bad.  Good is all the forces that brings forth a life for joy and happiness.  Bad is all the force that stop life of joy and happiness.  Many people believe that Joy and happiness is the natural selection for all people.  However, we the Iranian people know that many people chase after misery and drama and chose that over good life.  In the teaching of Zarathustra the ultimate goal is peace and serenity for all man kind, animal life, and green life.  The only way to gain that is through wisdom.  
 
+We learn about Wisdom in Gatha.  Zarathustra addresses the seekers of Wisdom and those who posses wisdom and refers to the construct of good and bad.  Zarathustra nurtures and nurses the God of life and wisdom, the cleansed mind, and the way of wisdom.  He chooses the path of peace and serenity at the bright light of wisdom.  Zarathustra asks his followers ,before the day of selection, to listen to the best teaching and observe the best training equipped with wisdom.  Every single one of you man and women select the best path with full knowledge and understanding.  Once you become familiar with the purpose of this duality of good and bad which is constructed by the god of life and wisdom.  You shall observe that peace and serenity belongs to the those who choose rightness and elongated measry belongs to those who choose self deception.  We shall belong to the rank of those who continuously fresh and renew the world.  The God who gave us life and wisdom has gifted us peace and serenity in the shadow of wisdom such that we cultivate hour path and ways under the shadow of wisdom and cognition to rightness.  
+
+
+
+
+
 
