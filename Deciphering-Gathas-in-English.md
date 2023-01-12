@@ -51,4 +51,6 @@ The most important part of cognition in the book of Gatha is 'da-e-yna'.  The be
 
 The world Ahura Mazda has three parts.  Aho is existence, ra is one who has or owner, mazda is expanding wisdom.  Fardosi translated Ahurz Mazda the God who gives life and wisdom.  In the Zarathustra's view of the world the god of life and wisdom is the source of joy and happiness in the two worlds.  Zarathustra  understand wisdom to be more important than all knowledge and science. He says science that is not led by wisdom is destructive and science that is led by wisdom makes the world a better place. 
 
+The word Wisdom in Gatha is Kheratoy and is not related to knowledge and science.  Knowledge is earned during a period of time.  One can go to school, high school, college or use trial and error to acquire knowledge.  Wisdom is born with us at the time of birth.  It is related to human nature.  if one is born in cleansed society, wisdom is allowed to expand and grow.  if one is born in a religious society, wisdom is hindered and does not blossom.  There are people who are scientist however have no wisdom.  We witnessed in the early days of revolution in Iran.  Many people who were Medical Doctors or college professors.  They did very unwise things while heavily educated.  
+
 
