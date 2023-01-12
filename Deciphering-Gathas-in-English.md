@@ -53,4 +53,4 @@ The world Ahura Mazda has three parts.  Aho is existence, ra is one who has or o
 
 The word Wisdom in Gatha is Kheratoy and is not related to knowledge and science.  Knowledge is earned during a period of time.  One can go to school, high school, college or use trial and error to acquire knowledge.  Wisdom is born with us at the time of birth.  It is related to human nature.  if one is born in cleansed society, wisdom is allowed to expand and grow.  if one is born in a religious society, wisdom is hindered and does not blossom.  There are people who are scientist however have no wisdom.  We witnessed in the early days of revolution in Iran.  Many people who were Medical Doctors or college professors.  They did very unwise things while heavily educated.  
 
-
+Zarathustra said that the god of life and wisdom is the source of wisdom or the tool to tell good apart from bad.  Good is all the forces that brings forth a life for joy and happiness.  Bad is all the force that stop life of joy and happiness.  
