@@ -57,8 +57,5 @@ Zarathustra said that the god of life and wisdom is the source of wisdom or the 
 
 We learn about Wisdom in Gatha.  Zarathustra addresses the seekers of Wisdom and those who posses wisdom and refers to the construct of good and bad.  Zarathustra nurtures and nurses the God of life and wisdom, the cleansed mind, and the way of wisdom.  He chooses the path of peace and serenity at the bright light of wisdom.  Zarathustra asks his followers ,before the day of selection, to listen to the best teaching and observe the best training equipped with wisdom.  Every single one of you man and women select the best path with full knowledge and understanding.  Once you become familiar with the purpose of this duality of good and bad which is constructed by the god of life and wisdom.  You shall observe that peace and serenity belongs to the those who choose rightness and elongated measry belongs to those who choose self deception.  We shall belong to the rank of those who continuously fresh and renew the world.  The God who gave us life and wisdom has gifted us peace and serenity in the shadow of wisdom such that we cultivate hour path and ways under the shadow of wisdom and cognition to rightness.  
 
-
-
-
-
-
+The world that the god of life and wisdom has created is always changing so it can progress.  Nothing is stationary in this world and there is progress and movement in everything.  Zarathustra's point of view regarding God is he is knowledgeable however not capable, since he has created a universe that needs constant progress.  In our point of view of human beings if god was capable he would create a world that is content and happy naturally and does not need progress.  The reason for creation of man kind is to assist god, under the shadow of cleansed mind, to bring forth progress such that mankind, animal kind, and the plant life have peace and serentiy in the world. 
+ 
