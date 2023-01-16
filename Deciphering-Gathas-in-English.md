@@ -61,4 +61,8 @@ The world that the god of life and wisdom has created is always changing so it c
 
 The god who gave life and wisdom has six properties or features required for a world of peace and serenity.  The first feature is Asha which became Artha during the Achaemenes.  Asha became order or art in English.  Asha or art or order life is the law that brings our world toward completion, progress, peace and serenity.  The god of life and wisdom created this world in his mind.  While it was in his mind, it was perfect.  This perfect model, Asha, art of life was implemented in the material world.  For example the moon, earth and the sun were created.  At the time this perfect model was implemented, there were imperfections.  The purpose of human beings is to make progress in our world toward that perfect art of life.  The purpose or the desire for mankind on mother earth is to implement the laws of Asha or Art of life to bring forth progress.  Asha or co-operation, became Art in Latin and means the order of better life or the Art of life.
 
- 
+The second property of the god of life and wisdom is cleansed mind.  Vahomana is the second property which helps us connect to the god of life and wisdom.  Vahoman allows our cleansed mind to connect to the god of life and wisdom's cleansed mind.  This pulls us towards a peaceful life.
+
+
+
+
