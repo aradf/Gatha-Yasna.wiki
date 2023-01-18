@@ -71,5 +71,5 @@ The discovery and points that Zarathustra talks about through out the Gatha is n
 
 Zarathustra teaches us what he learned in the physical world such that we can lay the foundation of peace and serenity in the world.  There is no sin and no reward.  If you listen to the Zarathustra's teaching there is no positive reward and if you do not listen there is no sin.  There is only one law in the teaching of Zarathustra.  The law action and reaction.  If you plant an apple tree, you get an apple.  if you plant an orange tree, you get an orange.  
 
-
+Since we the mankind have the freedom of choice, we are responsible for the outcome of hour choices.  If we base our choice on wisdom, we have peace and serenity in this world and this peace and serenity becomes part of our internal conscious.  In the domain of heaven this peace and serenity will be with us.
 
