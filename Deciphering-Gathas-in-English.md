@@ -67,6 +67,6 @@ A sample of Zarathustra's philosophy and path (order and religion).  The capable
 
 This the point of view and Philosophy of Zarathustra from Gathas.  When he tells Ahura Mazda that the God of Life and Wisdom is the source expansion was revealed to Zarathustra when he cleansed his mind of intrusive thoughts.  He learned from the God of Life and Wisdom the difficulty of teach mankind about the path to Ahura Mazda.  How can one teach people about wisdom, cleansed minds, and the connection between the mind world and heaven.  Man kind has spent 100 of years in self-deception and accepts it as the truth.  how can we introduce man kind to this training.  We will talk regarding this issue in the future.
 
-
+The discovery and points that Zarathustra talks about through out the Gatha is neither a list of do and don't nor advise.  Gatha does not tell us to eat one way or another, cloth one way or another, talk one way and another.  Gathas does not have sin or good/bad rewards as they are understood in the Abraham religions.  What Zarathustra talks about in the Gathas are the point he discovers as he search and understand through the physical universe. 
 
 
