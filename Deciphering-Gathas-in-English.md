@@ -73,3 +73,9 @@ Zarathustra teaches us what he learned in the physical world such that we can la
 
 Since we the mankind have the freedom of choice, we are responsible for the outcome of hour choices.  If we base our choice on wisdom, we have peace and serenity in this world and this peace and serenity becomes part of our internal conscious.  In the domain of heaven this peace and serenity will be with us.
 
+-------
+
+We talked about the world view, creation, and philosophy of Zarathustra regarding the path to contrive a life full of serenity and a blooming world.  In the second section, we talked about the highest impact of world philosophy to connect and unify the domain of mind/thought with the domain of heaven.  Many of the authors in the west believe that He pushed the world forward with his philosophy.  We talk about Zarathustra from here on.  The name Zarathustr means a bright shining star. The word Zara means shining, thus means expanding or bright and str means star.  His father name was Pero-shis-pa.  
+
+
+
