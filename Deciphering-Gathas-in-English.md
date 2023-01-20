@@ -75,7 +75,7 @@ Since we the mankind have the freedom of choice, we are responsible for the outc
 
 -------
 
-We talked about the world view, creation, and philosophy of Zarathustra regarding the path to contrive a life full of serenity and a blooming world.  In the second section, we talked about the highest impact of world philosophy to connect and unify the domain of mind/thought with the domain of heaven.  Many of the authors in the west believe that He pushed the world forward with his philosophy.  We talk about Zarathustra from here on.  The name Zarathustr means a bright shining star. The word Zara means shining, thus means expanding or bright and str means star.  His father name was Pero-shis-pa.  
+We talked about the world view, creation, and philosophy of Zarathustra regarding the path to contrive a life full of serenity and a blooming world.  In the second section, we talked about the highest impact of world philosophy to connect and unify the domain of mind/thought with the domain of heaven.  Many of the authors in the west believe that He pushed the world forward with his philosophy.  We talk about Zarathustra from here on.  The name Zarathustr means a bright shining star. The word Zara means shining, thus means expanding or bright and str means star.  His father name was Pero-shis-pa.  His mother name was dogh-dava and his wife name was hamo-we.  He had 3 boys and 3 girls.  his holy body is placed in Ahura's paradise which is called Garo-Demna in Gatha.  He died at the age of 77 and people believe that he is barred in mazar sharif in Afghanistan in the state of Balkh.  he was born 4000 thousand years ago and his calendar starts wen gatha was created not when he was born. 
 
 
 
