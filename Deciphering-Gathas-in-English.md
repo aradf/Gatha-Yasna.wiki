@@ -81,5 +81,7 @@ The god of life and wisdom exist in all of creation and we all have god in us, s
 
 He was the first who said we are not born to suffer and then die in the history mankind.  We are here to have peace and serenity.  This was the message of the grand teacher, Monotheist, Montra or Montran.  Zarathustra did not bring a religion instead he brought a philosophy, system of thoughts or model to live a good life.  The world dean is from da-ayna which means internal knowledge and internal conscious.  Every thought, action, words is recorded in our da-ayna.  This word became polluted int the Sami or Abrhim religion.  In these religions it became a list of do and don't, eat this and do not eat other things, cloth this way and do not cloth another way.  It is a system of thoughts with no order and control.  Freedom of choice is an absolute principal supporting peace and serenity for mankind and sharing other members of mankind community in this joy.  We look at the world from this point of view.
 
-The philosophy of Zarathustra make a creator out of every human.  Mankind in the 21th century can create set of rules and laws to bring peace, serenity, joy and fruitfulness to mankind, animal life, and plant life.  
+The philosophy of Zarathustra make a creator out of every human.  Mankind in the 21th century can create set of rules and laws to bring peace, serenity, joy and fruitfulness to mankind, animal life, and plant life.  There Mobad in the teaching of Zarathustra.  They have one task to stop superstition and spread wisdom.  To be a Mobad is not a job and there is no income.  They engineers, scientist, doctors who teach the path of Zoroaster due personal interest.  There is no financial reward.
+
+
 
