@@ -83,5 +83,7 @@ He was the first who said we are not born to suffer and then die in the history 
 
 The philosophy of Zarathustra make a creator out of every human.  Mankind in the 21th century can create set of rules and laws to bring peace, serenity, joy and fruitfulness to mankind, animal life, and plant life.  There Mobad in the teaching of Zarathustra.  They have one task to stop superstition and spread wisdom.  To be a Mobad is not a job and there is no income.  They engineers, scientist, doctors who teach the path of Zoroaster due personal interest.  There is no financial reward.
 
+Zarathusra started the Mobed organization.  The word Mog or Mobed means grand knowledge, grand wisdom, grand point of view about world.  Their responsibility was to talk with Zarathustra and identify the cause of torcher, pain, suffering on mother earth and find a way to resolve it. He talks about seven property of Mobed in Gathas.
+
 
 
