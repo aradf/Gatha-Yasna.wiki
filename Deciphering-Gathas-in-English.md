@@ -85,5 +85,7 @@ The philosophy of Zarathustra make a creator out of every human.  Mankind in the
 
 Zarathusra started the Mobed organization.  The word Mog or Mobed means grand knowledge, grand wisdom, grand point of view about world.  Their responsibility was to talk with Zarathustra and identify the cause of torcher, pain, suffering on mother earth and find a way to resolve it. He talks about seven property of Mobed in Gathas.
 
+Zarathustra asks the god who give life and wisdom to walk towards him and reveal himself to Zarathustra.  Under the shadow of rightness and cleansed mind, we like to spread the message of Mobeds' to mankind.  He is referring to what the Mobed have arrived at.  To Mazda who is the sincere and invariable friend who helps Zarathustra.  The reward promised to the Mobed's Ahura's heaven which is the place one arrives at Mazda from the beginning.  Havez of Shiraz talks about Mobed 3000 years after Zarathustra.  He calls Zarathustra the old man of Mobed.  The light of Ahura Mazda shines from the ruins of house Mobed (Magi), this is wonderful light and how do I see it, what the old man of Mobed gave us is dear and the fire he started in our hearts is forever, while there is place to drink to God and his path is present we follow the path of the old man of Mobed (Magi), the message of Zarathustra is forever singing in our ears, we are how we are and have been for thousand of years, the old man of Mobed (Magi) give us the path to ahura mazda and we shall never leave that path.
+
 
 
