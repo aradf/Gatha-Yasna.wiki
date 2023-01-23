@@ -91,6 +91,7 @@ It is important to know what happened to Mabed (Magi) after Zarathustra passed a
 
 How did the teaching of Zarathustra spread in the Hakhamesnh empire.  The connected the west to the east and owned 28 countries under their flag.  The Zor-van-ie who called themselves Mobed or (Magi) and had dichotomy introduced to the Zoroastrian teaching.  Many of the Greek philosophers were influence under the teaching of Zoroaster with Zor-va-nie influence. The Greeks made Zoroaster symbol of their science.  Pythagorean said he is a student of Zoroaster.  we know that they were 1000 years apart.
 
+After the Hakhamensh self-imploded, The attraction to Zarathustra expanded. In Rome and Greece, the scientist and philosophers related their work to Zarathustra. Wnen Friedrich Nietzsche said thus spoke Zarathustra, it was borrowed from Greek philosophers. When Christ entered Europe they destroyed Zarathustra to compete for business.   They intellectual realized that this is cultural battle.  They entered the deepest point of Rome and Greece and discovered the ancient teachings of Zoroaster. 
 
 
 
