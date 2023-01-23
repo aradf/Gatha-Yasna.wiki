@@ -87,5 +87,10 @@ Zarathusra started the Mobed organization.  The word Mog or Mobed means grand kn
 
 Zarathustra asks the god who give life and wisdom to walk towards him and reveal himself to Zarathustra.  Under the shadow of rightness and cleansed mind, we like to spread the message of Mobeds' to mankind.  He is referring to what the Mobed have arrived at.  To Mazda who is the sincere and invariable friend who helps Zarathustra.  The reward promised to the Mobed's Ahura's heaven which is the place one arrives at Mazda from the beginning.  Havez of Shiraz talks about Mobed 3000 years after Zarathustra.  He calls Zarathustra the old man of Mobed.  The light of Ahura Mazda shines from the ruins of house Mobed (Magi), this is wonderful light and how do I see it, what the old man of Mobed gave us is dear and the fire he started in our hearts is forever, while there is place to drink to God and his path is present we follow the path of the old man of Mobed (Magi), the message of Zarathustra is forever singing in our ears, we are how we are and have been for thousand of years, the old man of Mobed (Magi) give us the path to ahura mazda and we shall never leave that path.
 
+It is important to know what happened to Mabed (Magi) after Zarathustra passed away. There is little known about them till the middle of Sasanian dynasty.  There was infighting among religions. The religion of Zor-van-ie whose god was endless time win the battle of religions inside the dynasty.  They introduce the dichotomy to their teaching of Zor-van-ie, call themselves Mobed or (Magi), and call Zarathustra their prophet.  They beat the real Zoroastrian in terms of dominance. Today we only respect the Gathas, since that is the only word from Zarathustra. 
+
+
+
+
 
 
