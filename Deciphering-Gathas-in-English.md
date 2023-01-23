@@ -89,7 +89,7 @@ Zarathustra asks the god who give life and wisdom to walk towards him and reveal
 
 It is important to know what happened to Mabed (Magi) after Zarathustra passed away. There is little known about them till the middle of Sasanian dynasty.  There was infighting among religions. The religion of Zor-van-ie whose god was endless time win the battle of religions inside the dynasty.  They introduce the dichotomy to their teaching of Zor-van-ie, call themselves Mobed or (Magi), and call Zarathustra their prophet.  They beat the real Zoroastrian in terms of dominance. Today we only respect the Gathas, since that is the only word from Zarathustra. 
 
-
+How did the teaching of Zarathustra spread in the Hakhamesnh empire.  The connected the west to the east and owned 28 countries under their flag.  The Zor-van-ie who called themselves Mobed or (Magi) and had dichotomy introduced to the Zoroastrian teaching.  Many of the Greek philosophers were influence under the teaching of Zoroaster with Zor-va-nie influence. The Greeks made Zoroaster symbol of their science.  Pythagorean said he is a student of Zoroaster.  we know that they were 1000 years apart.
 
 
 
