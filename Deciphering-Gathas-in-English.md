@@ -93,5 +93,5 @@ How did the teaching of Zarathustra spread in the Hakhamesnh empire.  The connec
 
 After the Hakhamensh self-imploded, The attraction to Zarathustra expanded. In Rome and Greece, the scientist and philosophers related their work to Zarathustra. Wnen Friedrich Nietzsche said thus spoke Zarathustra, it was borrowed from Greek philosophers. When Christ entered Europe they destroyed Zarathustra to compete for business.   They intellectual realized that this is cultural battle.  They entered the deepest point of Rome and Greece and discovered the ancient teachings of Zoroaster. 
 
-
+Zarathustra became famous again.  George Gemistus Plethon who was familiar with culture and philosophy of Zarathustra tried very hard to save humanity from the Abrahimic religions.  His views became the roots of Humanism.  Zarathustra said Gods are now dead and the only universal god is the one who gave life and wisdom.  This was also used in the book thus spoke Zarathustra.  
 
